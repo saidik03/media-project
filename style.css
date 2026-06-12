@@ -1,0 +1,20 @@
+body {
+    background: black;
+    color: white;
+}
+
+
+@media (max-width: 800px) {
+    body {
+        background-color: red;
+        background-image: url(https://img-webcalypt.ru/img/thumb/lg/images/meme-templates/UtvjjGghKINxcSdjIEoD8k6yx9Vej2DY.jpg.jpg);
+        background-size: cover;
+    }
+
+    .me img{ 
+        display: none;
+    } 
+
+}    
+
+
